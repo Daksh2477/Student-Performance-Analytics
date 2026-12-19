@@ -1,0 +1,377 @@
+{
+  "uci_math_early_reg": {
+    "task_id": "uci_math_early_reg",
+    "task_type": "regression",
+    "n_train": 316,
+    "n_test": 79,
+    "numeric_features": [
+      "age",
+      "Medu",
+      "Fedu",
+      "traveltime",
+      "studytime",
+      "failures",
+      "famrel",
+      "freetime",
+      "goout",
+      "Dalc",
+      "Walc",
+      "health",
+      "absences"
+    ],
+    "categorical_features": [
+      "school",
+      "sex",
+      "address",
+      "famsize",
+      "Pstatus",
+      "Mjob",
+      "Fjob",
+      "reason",
+      "guardian",
+      "schoolsup",
+      "famsup",
+      "paid",
+      "activities",
+      "nursery",
+      "higher",
+      "internet",
+      "romantic"
+    ],
+    "best_model": "Random Forest Regressor",
+    "metrics": [
+      {
+        "Model": "Linear Regression",
+        "CV_R2_Mean": -0.0924,
+        "CV_R2_Std": 0.2233,
+        "CV_RMSE_Mean": 4.607,
+        "Test_MAE": 3.3953,
+        "Test_MSE": 17.6037,
+        "Test_RMSE": 4.1957,
+        "Test_R2": 0.1415
+      },
+      {
+        "Model": "Decision Tree Regressor",
+        "CV_R2_Mean": -0.0257,
+        "CV_R2_Std": 0.327,
+        "CV_RMSE_Mean": 4.3899,
+        "Test_MAE": 3.7491,
+        "Test_MSE": 23.5551,
+        "Test_RMSE": 4.8534,
+        "Test_R2": -0.1487
+      },
+      {
+        "Model": "Random Forest Regressor",
+        "CV_R2_Mean": 0.1939,
+        "CV_R2_Std": 0.1486,
+        "CV_RMSE_Mean": 3.9668,
+        "Test_MAE": 3.0818,
+        "Test_MSE": 14.7137,
+        "Test_RMSE": 3.8358,
+        "Test_R2": 0.2824
+      }
+    ]
+  },
+  "uci_math_progress_reg": {
+    "task_id": "uci_math_progress_reg",
+    "task_type": "regression",
+    "n_train": 316,
+    "n_test": 79,
+    "numeric_features": [
+      "age",
+      "Medu",
+      "Fedu",
+      "traveltime",
+      "studytime",
+      "failures",
+      "famrel",
+      "freetime",
+      "goout",
+      "Dalc",
+      "Walc",
+      "health",
+      "absences",
+      "G1",
+      "G2"
+    ],
+    "categorical_features": [
+      "school",
+      "sex",
+      "address",
+      "famsize",
+      "Pstatus",
+      "Mjob",
+      "Fjob",
+      "reason",
+      "guardian",
+      "schoolsup",
+      "famsup",
+      "paid",
+      "activities",
+      "nursery",
+      "higher",
+      "internet",
+      "romantic"
+    ],
+    "best_model": "Random Forest Regressor",
+    "metrics": [
+      {
+        "Model": "Linear Regression",
+        "CV_R2_Mean": 0.8039,
+        "CV_R2_Std": 0.0317,
+        "CV_RMSE_Mean": 1.9869,
+        "Test_MAE": 1.6467,
+        "Test_MSE": 5.6566,
+        "Test_RMSE": 2.3784,
+        "Test_R2": 0.7241
+      },
+      {
+        "Model": "Decision Tree Regressor",
+        "CV_R2_Mean": 0.8425,
+        "CV_R2_Std": 0.0226,
+        "CV_RMSE_Mean": 1.7645,
+        "Test_MAE": 1.1255,
+        "Test_MSE": 4.104,
+        "Test_RMSE": 2.0258,
+        "Test_R2": 0.7999
+      },
+      {
+        "Model": "Random Forest Regressor",
+        "CV_R2_Mean": 0.8844,
+        "CV_R2_Std": 0.0351,
+        "CV_RMSE_Mean": 1.5318,
+        "Test_MAE": 1.1755,
+        "Test_MSE": 3.9857,
+        "Test_RMSE": 1.9964,
+        "Test_R2": 0.8056
+      }
+    ]
+  },
+  "uci_math_early_clf": {
+    "task_id": "uci_math_early_clf",
+    "task_type": "classification",
+    "labels": [
+      "Fail (G3<10)",
+      "Pass (G3\u226510)"
+    ],
+    "n_train": 316,
+    "n_test": 79,
+    "class_balance_positive_pct": 67.09,
+    "numeric_features": [
+      "age",
+      "Medu",
+      "Fedu",
+      "traveltime",
+      "studytime",
+      "failures",
+      "famrel",
+      "freetime",
+      "goout",
+      "Dalc",
+      "Walc",
+      "health",
+      "absences"
+    ],
+    "categorical_features": [
+      "school",
+      "sex",
+      "address",
+      "famsize",
+      "Pstatus",
+      "Mjob",
+      "Fjob",
+      "reason",
+      "guardian",
+      "schoolsup",
+      "famsup",
+      "paid",
+      "activities",
+      "nursery",
+      "higher",
+      "internet",
+      "romantic"
+    ],
+    "best_model": "Random Forest Classifier",
+    "confusion_matrices": {
+      "Logistic Regression": [
+        [
+          12,
+          14
+        ],
+        [
+          18,
+          35
+        ]
+      ],
+      "Random Forest Classifier": [
+        [
+          12,
+          14
+        ],
+        [
+          11,
+          42
+        ]
+      ]
+    },
+    "metrics": [
+      {
+        "Model": "Logistic Regression",
+        "CV_Accuracy_Mean": 0.6838,
+        "CV_F1_Mean": 0.7556,
+        "Test_Accuracy": 0.5949,
+        "Test_Precision": 0.7143,
+        "Test_Recall": 0.6604,
+        "Test_F1": 0.6863
+      },
+      {
+        "Model": "Random Forest Classifier",
+        "CV_Accuracy_Mean": 0.6931,
+        "CV_F1_Mean": 0.7758,
+        "Test_Accuracy": 0.6835,
+        "Test_Precision": 0.75,
+        "Test_Recall": 0.7925,
+        "Test_F1": 0.7706
+      }
+    ]
+  },
+  "spf_exam_reg": {
+    "task_id": "spf_exam_reg",
+    "task_type": "regression",
+    "n_train": 5285,
+    "n_test": 1322,
+    "numeric_features": [
+      "Hours_Studied",
+      "Attendance",
+      "Sleep_Hours",
+      "Previous_Scores",
+      "Tutoring_Sessions",
+      "Physical_Activity"
+    ],
+    "categorical_features": [
+      "Parental_Involvement",
+      "Access_to_Resources",
+      "Extracurricular_Activities",
+      "Motivation_Level",
+      "Internet_Access",
+      "Family_Income",
+      "Teacher_Quality",
+      "School_Type",
+      "Peer_Influence",
+      "Learning_Disabilities",
+      "Parental_Education_Level",
+      "Distance_from_Home",
+      "Gender"
+    ],
+    "best_model": "Linear Regression",
+    "metrics": [
+      {
+        "Model": "Linear Regression",
+        "CV_R2_Mean": 0.7159,
+        "CV_R2_Std": 0.0337,
+        "CV_RMSE_Mean": 2.0874,
+        "Test_MAE": 0.4523,
+        "Test_MSE": 3.256,
+        "Test_RMSE": 1.8044,
+        "Test_R2": 0.7697
+      },
+      {
+        "Model": "Decision Tree Regressor",
+        "CV_R2_Mean": 0.4904,
+        "CV_R2_Std": 0.015,
+        "CV_RMSE_Mean": 2.7974,
+        "Test_MAE": 1.6036,
+        "Test_MSE": 6.5396,
+        "Test_RMSE": 2.5573,
+        "Test_R2": 0.5373
+      },
+      {
+        "Model": "Random Forest Regressor",
+        "CV_R2_Mean": 0.6295,
+        "CV_R2_Std": 0.0298,
+        "CV_RMSE_Mean": 2.3852,
+        "Test_MAE": 1.0566,
+        "Test_MSE": 4.4116,
+        "Test_RMSE": 2.1004,
+        "Test_R2": 0.6879
+      }
+    ]
+  },
+  "spf_attention_clf": {
+    "task_id": "spf_attention_clf",
+    "task_type": "classification",
+    "labels": [
+      "On Track (>64)",
+      "Needs Attention (\u226464)"
+    ],
+    "n_train": 5285,
+    "n_test": 1322,
+    "class_balance_positive_pct": 21.98,
+    "numeric_features": [
+      "Hours_Studied",
+      "Attendance",
+      "Sleep_Hours",
+      "Previous_Scores",
+      "Tutoring_Sessions",
+      "Physical_Activity"
+    ],
+    "categorical_features": [
+      "Parental_Involvement",
+      "Access_to_Resources",
+      "Extracurricular_Activities",
+      "Motivation_Level",
+      "Internet_Access",
+      "Family_Income",
+      "Teacher_Quality",
+      "School_Type",
+      "Peer_Influence",
+      "Learning_Disabilities",
+      "Parental_Education_Level",
+      "Distance_from_Home",
+      "Gender"
+    ],
+    "best_model": "Logistic Regression",
+    "confusion_matrices": {
+      "Logistic Regression": [
+        [
+          1000,
+          31
+        ],
+        [
+          0,
+          291
+        ]
+      ],
+      "Random Forest Classifier": [
+        [
+          941,
+          90
+        ],
+        [
+          29,
+          262
+        ]
+      ]
+    },
+    "metrics": [
+      {
+        "Model": "Logistic Regression",
+        "CV_Accuracy_Mean": 0.9746,
+        "CV_F1_Mean": 0.9456,
+        "Test_Accuracy": 0.9766,
+        "Test_Precision": 0.9037,
+        "Test_Recall": 1.0,
+        "Test_F1": 0.9494
+      },
+      {
+        "Model": "Random Forest Classifier",
+        "CV_Accuracy_Mean": 0.916,
+        "CV_F1_Mean": 0.8242,
+        "Test_Accuracy": 0.91,
+        "Test_Precision": 0.7443,
+        "Test_Recall": 0.9003,
+        "Test_F1": 0.8149
+      }
+    ]
+  }
+}
